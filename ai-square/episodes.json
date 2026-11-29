@@ -1198,5 +1198,15 @@
     "size": 3928269,
     "guid": "ai-square-2026-11-28",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 121,
+    "date": "2026-11-29T08:30:00",
+    "title": "AI Squared #121 — 29/11/2026",
+    "description": "On the program: AI mathematical discoveries, robots delivering mail in China, reshaping scientific research with AI.\n\n📰 Sources : <a href=\"https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np\">Axios</a> | <a href=\"https://www.facebook.com/EconomicTimes/posts/scientists-are-overwhelmingly-betting-on-ai-to-speed-up-discovery-artificial-int/1671541978335037\">The Economic Times / OpenAI</a> | <a href=\"https://open.spotify.com/show/033IccX3EPTY60YhP30Pwm\">Spotify - Physical AI Daily</a> | <a href=\"https://interestingengineering.com/ai-robotics/physical-ai-gave-machines-eyes-touch\">Interesting Engineering</a> | <a href=\"https://www.facebook.com/TheEconomist/posts/robots-are-getting-smarter-nimbler-and-cheaper\">The Economist (Facebook)</a> | <a href=\"https://www.unesco.org/en/articles/call-proposal-world-heritage-animation\">UNESCO</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261129.mp3",
+    "size": 4482525,
+    "guid": "ai-square-2026-11-29",
+    "duration": "00:15:00"
   }
 ]

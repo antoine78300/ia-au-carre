@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Sat, 28 Nov 2026 07:39:49 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:40:02 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #121 — 29/11/2026</title>
+      <description><![CDATA[On the program: AI mathematical discoveries, robots delivering mail in China, reshaping scientific research with AI.
+
+📰 Sources : <a href="https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np">Axios</a> | <a href="https://www.facebook.com/EconomicTimes/posts/scientists-are-overwhelmingly-betting-on-ai-to-speed-up-discovery-artificial-int/1671541978335037">The Economic Times / OpenAI</a> | <a href="https://open.spotify.com/show/033IccX3EPTY60YhP30Pwm">Spotify - Physical AI Daily</a> | <a href="https://interestingengineering.com/ai-robotics/physical-ai-gave-machines-eyes-touch">Interesting Engineering</a> | <a href="https://www.facebook.com/TheEconomist/posts/robots-are-getting-smarter-nimbler-and-cheaper">The Economist (Facebook)</a> | <a href="https://www.unesco.org/en/articles/call-proposal-world-heritage-animation">UNESCO</a>]]></description>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261129.mp3" length="4482525" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-11-29</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>121</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #120 — 28/11/2026</title>
       <description><![CDATA[On the program: AI robotics breakthroughs, Robbyant's latest innovations, this week's major AI developments.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>72</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #71 — 10/10/2026</title>
-      <description><![CDATA[On the program: China's first certified AI avatar Yuri performs live, weekly AI breakthroughs and innovations.
-
-📰 Sources : <a href="https://global.chinadaily.com.cn/a/202610/09/WS6ac83381e4b06d4aa0561c47.html">China Daily</a> | <a href="https://www.azom.com/news.aspx?newsID=65908">AZOM</a> | <a href="https://roboticsandautomationnews.com/2026/10/09/monolithos-launches-long-term-memory-system-for-robots-and-embodied-ai/105780">Robotics & Automation News</a> | <a href="https://eu.36kr.com/en/p/4017887613538182">36kr</a> | <a href="https://www.streetinsider.com/Binary+News+Network/VAYLA+Arena+and+the+AI+Music+Discovery+Challenge+%E2%80%94+Why+Human+Participation+Matters+in+an+Age+of+Expanding+Creation/27168418.html">Street Insider / Binary News Network</a> | <a href="https://menafn.com/1111782052/Robbyant-And-AFDE-Expand-Embodied-AI-Robotics-In-Middle-East">Robotics & Automation News / MENAFN</a>]]></description>
-      <pubDate>Sat, 10 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261010.mp3" length="4383885" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-10</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>71</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
