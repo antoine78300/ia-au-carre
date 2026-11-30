@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Sun, 29 Nov 2026 07:40:02 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:40:06 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #122 — 30/11/2026</title>
+      <description><![CDATA[On program: autonomous multi-agent systems, structural viability conditions, AI agent complexity and contradictions.
+
+📰 Sources : <a href="https://emergent.sh/news/webbrain-open-source-browser-agent-launches">Emergent.sh</a> | <a href="https://businessengineer.ai/p/the-rise-of-highly-persistent-multi">Business Engineer</a> | <a href="https://thenewstack.io/ai-agent-data-reliability">The New Stack</a> | <a href="https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4">MLQ.ai</a> | <a href="https://www.tokenpost.com/news/technology/64385">TokenPost</a> | <a href="https://mlq.ai/academy/how-ai-agents-work/how-tool-calling-works">MLQ.ai</a>]]></description>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261130.mp3" length="4074429" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-11-30</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>122</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #121 — 29/11/2026</title>
       <description><![CDATA[On the program: AI mathematical discoveries, robots delivering mail in China, reshaping scientific research with AI.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>73</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #72 — 11/10/2026</title>
-      <description><![CDATA[On the programme: Atlas robot's next-generation hands, AI developments, Sunday tech news roundup.
-
-📰 Sources : <a href="https://finance.yahoo.com/technology/ai/articles/ai-made-music-fast-city-141000525.html">Yahoo Finance / PRNewswire</a> | <a href="https://finance.biggo.com/news/30103f85-6ade-41d2-a112-d6856ac81a55">BigGo Finance</a> | <a href="https://carnewschina.com/2026/10/10/byd-unveils-design-for-its-first-self-developed-humanoid-robot">CarNewsChina / StarNews</a> | <a href="https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work">Boston Dynamics Blog</a> | <a href="https://english.bit.edu.cn/2026-10/10/c_1217939.htm">Beijing Institute of Technology</a> | <a href="https://www.bbc.com/news/articles/c5vgjm3gk7rzo">BBC News</a>]]></description>
-      <pubDate>Sun, 11 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261011.mp3" length="12306093" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-11</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>72</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
