@@ -1438,5 +1438,15 @@
     "size": 9904557,
     "guid": "ia-au-carre-2026-11-29",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 145,
+    "date": "2026-11-30T08:30:00",
+    "title": "IA au Carré #145 — 30/11/2026",
+    "description": "Au programme : systèmes multi-agents autonomes, défis organisationnels de l'IA, contradictions émergentes dans les agents intelligents.\n\n📰 Sources : <a href=\"https://emergent.sh/news/webbrain-open-source-browser-agent-launches\">Emergent.sh</a> | <a href=\"https://businessengineer.ai/p/the-rise-of-highly-persistent-multi\">Business Engineer</a> | <a href=\"https://thenewstack.io/ai-agent-data-reliability\">The New Stack</a> | <a href=\"https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4\">MLQ.ai</a> | <a href=\"https://www.tokenpost.com/news/technology/64385\">TokenPost</a> | <a href=\"https://mlq.ai/academy/how-ai-agents-work/how-tool-calling-works\">MLQ.ai</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261130.mp3",
+    "size": 9512877,
+    "guid": "ia-au-carre-2026-11-30",
+    "duration": "00:15:00"
   }
 ]
