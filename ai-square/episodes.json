@@ -1218,5 +1218,15 @@
     "size": 4074429,
     "guid": "ai-square-2026-11-30",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 123,
+    "date": "2026-12-01T08:30:00",
+    "title": "AI Squared #123 — 01/12/2026",
+    "description": "On the program: Anthropic's cryptographic breakthrough, Google's multi-agent orchestration platform, AWS enters productivity market competition.\n\n📰 Sources : <a href=\"https://www.prnewswire.com/news-releases/logicgate-delivers-the-first-end-to-end-agentic-grc-platform-with-fall-2026-release-302952173.html\">PRNewswire</a> | <a href=\"https://securew2.com/blog/continuous-trust-agentic-ai\">SecureW2</a> | <a href=\"https://cacm.acm.org/blogcacm/patterns-endure-a2a-needs-an-agent-registry-before-it-needs-more-agents\">ACM Communications</a> | <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan\">Blog Google</a> | <a href=\"https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei\">Fortune</a> | <a href=\"https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/\">TechCrunch</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261201.mp3",
+    "size": 3775629,
+    "guid": "ai-square-2026-12-01",
+    "duration": "00:15:00"
   }
 ]
