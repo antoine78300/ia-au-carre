@@ -1458,5 +1458,15 @@
     "size": 9937581,
     "guid": "ia-au-carre-2026-12-01",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 147,
+    "date": "2026-12-02T08:30:00",
+    "title": "IA au Carré #147 — 02/12/2026",
+    "description": "Au programme : agents IA et cyberattaques sur infrastructures critiques, vulnérabilités dans les outils d'entreprise, lancement du nouveau modèle d'Amazon.\n\n📰 Sources : <a href=\"https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next\">PTC</a> | <a href=\"https://www.investing.com/news/transcripts/aws-at-reinvent-2026-agentic-ai-takes-center-stage-93CH-5057490\">Investing.com</a> | <a href=\"https://www.scworld.com/brief/blind-llm-agents-tool-faces-scrutiny-as-malware-authors-adopt-it\">BeyondTrust</a> | <a href=\"https://www.hlc.com/en/publications/uk-fcas-approach-to-agentic-ai\">HLR</a> | <a href=\"https://www.freep.com/press-release/story/278862/newo-lets-customers-and-partners-build-voice-ai-agents-with-their-own-ai-tools\">Detroit Free Press</a> | <a href=\"https://aiweekly.co/alerts/brown-cs-0190-builds-agents-from-scratch-teaches-injection\">AI Weekly</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261202.mp3",
+    "size": 9996717,
+    "guid": "ia-au-carre-2026-12-02",
+    "duration": "00:15:00"
   }
 ]
