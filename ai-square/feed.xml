@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Wed, 02 Dec 2026 07:39:55 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:39:34 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #125 — 03/12/2026</title>
+      <description><![CDATA[On the program: global AI regulation in finance, Google's real-time voice models with invisible signatures, AI simulating living systems to fight cancer.
+
+📰 Sources : <a href="https://verafin.com/2026/12/what-the-occ-supervisory-framework-means-for-generative-and-agentic-ai-governance">Nasdaq Verafin</a> | <a href="https://www.jdsupra.com/legalnews/uk-fca-s-approach-to-agentic-ai-1662221">JDSupra (Hogan Lovells)</a> | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate">Blog Google</a> | <a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agents News</a> | <a href="https://www.justsecurity.org/166075/when-ai-agents-act-who-answers">Just Security</a> | <a href="https://emergent.sh/news/resident-runs-local-llm-agents-1gb-mcp-tools">Emergent.sh</a>]]></description>
+      <pubDate>Thu, 03 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261203.mp3" length="4106541" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-03</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>125</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #124 — 02/12/2026</title>
       <description><![CDATA[On the program: AI agents targeting critical infrastructure, enterprise software vulnerabilities, Amazon's new AI model.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>76</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #75 — 14/10/2026</title>
-      <description><![CDATA[On the program: Workday acquires C1.ai and partners with Anthropic, Google releases new AI model, security vulnerability discovered.
-
-📰 Sources : <a href="https://ffnews.com/news/re-embargoed-workday-rising-announcements-46731dd5">FF News</a> | <a href="https://blog.workday.com/en-us/custom-agents.html">Workday Blog</a> | <a href="https://www.prnewswire.com/news-releases/contentsquare-announces-new-ai-first-experience-platform-to-optimize-every-human-and-agent-journey-302906551.html">PR Newswire</a> | <a href="https://gbhackers.com/researchers-discover-253-security-vulnerabilities">GB Hackers</a> | <a href="https://www.euronews.com/2026/10/13/anthropic-warns-ai-will-soon-self-replicate-and-spread-beyond-data-centres">Euronews</a> | <a href="https://techcrunch.com/2026/10/13/amex-introduces-a-framework-to-prevent-ai-agents-from-making-unauthorized-purchases">TechCrunch</a>]]></description>
-      <pubDate>Wed, 14 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261014.mp3" length="4627101" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-14</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>75</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
