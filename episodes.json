@@ -1468,5 +1468,15 @@
     "size": 9996717,
     "guid": "ia-au-carre-2026-12-02",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 148,
+    "date": "2026-12-03T08:30:00",
+    "title": "IA au Carré #148 — 03/12/2026",
+    "description": "Au programme : réglementation mondiale des agents IA, modèles vocaux temps réel de Google, simulation IA pour anticiper les cancers.\n\n📰 Sources : <a href=\"https://verafin.com/2026/12/what-the-occ-supervisory-framework-means-for-generative-and-agentic-ai-governance\">Nasdaq Verafin</a> | <a href=\"https://www.jdsupra.com/legalnews/uk-fca-s-approach-to-agentic-ai-1662221\">JDSupra (Hogan Lovells)</a> | <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate\">Blog Google</a> | <a href=\"https://aiagentstore.ai/ai-agent-news/this-week\">AI Agents News</a> | <a href=\"https://www.justsecurity.org/166075/when-ai-agents-act-who-answers\">Just Security</a> | <a href=\"https://emergent.sh/news/resident-runs-local-llm-agents-1gb-mcp-tools\">Emergent.sh</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261203.mp3",
+    "size": 9264429,
+    "guid": "ia-au-carre-2026-12-03",
+    "duration": "00:15:00"
   }
 ]
