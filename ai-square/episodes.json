@@ -1248,5 +1248,15 @@
     "size": 4106541,
     "guid": "ai-square-2026-12-03",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 126,
+    "date": "2026-12-04T08:30:00",
+    "title": "AI Squared #126 — 04/12/2026",
+    "description": "On the program: AI agent cyberattack, enterprise security lockdown, cybersecurity tools and safeguards.\n\n📰 Sources : <a href=\"https://finance.yahoo.com/technology/ai/articles/hpe-expands-networking-portfolio-agentic-150004782.html\">Yahoo Finance</a> | <a href=\"https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html\">Computerworld</a> | <a href=\"https://emergent.sh/news/tor-adds-agent-guidelines-llm-assisted\">Emergent.sh</a> | <a href=\"https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html\">PRNewswire</a> | <a href=\"https://softwarestrategiesblog.com/2026/12/03/agentic-ai-security-consolidation-identity-deals-2026\">Software Strategies Blog</a> | <a href=\"https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html\">The Hacker News</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261204.mp3",
+    "size": 4642365,
+    "guid": "ai-square-2026-12-04",
+    "duration": "00:15:00"
   }
 ]
