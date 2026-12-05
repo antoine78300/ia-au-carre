@@ -1258,5 +1258,15 @@
     "size": 4642365,
     "guid": "ai-square-2026-12-04",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 127,
+    "date": "2026-12-05T08:30:00",
+    "title": "AI Squared #127 — 05/12/2026",
+    "description": "On the program: AI's impact on creative jobs, generative AI in the workforce, NPR investigation into the future of illustrators and designers.\n\n📰 Sources : <a href=\"https://upjournals.up.ac.za/index.php/imageandtext/article/download/6361/5350/31117\">UP Journals (University of Pretoria)</a> | <a href=\"https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking\">NPR - The Indicator from Planet Money</a> | <a href=\"https://www.afp.com/pt/node/3856210\">AFP</a> | <a href=\"https://eu.36kr.com/en/p/4097282559645312\">36kr</a> | <a href=\"https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress?WT.mc_id=20261203_ai-letter-to-congress-med-med\">Gates Notes</a> | <a href=\"https://tech.yahoo.com/ai/deals/articles/people-now-paying-real-artists-171316590.html\">Yahoo Tech</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261205.mp3",
+    "size": 4297485,
+    "guid": "ai-square-2026-12-05",
+    "duration": "00:15:00"
   }
 ]
