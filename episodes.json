@@ -1498,5 +1498,15 @@
     "size": 9350829,
     "guid": "ia-au-carre-2026-12-05",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 151,
+    "date": "2026-12-06T08:30:00",
+    "title": "IA au Carré #151 — 06/12/2026",
+    "description": "Au programme : musique générée par IA sur YouTube, actualités technologiques de la semaine.\n\n📰 Sources : <a href=\"https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices\">Music Business Worldwide / Storyboard18</a> | <a href=\"https://www.youtube.com/watch?v=d7VUGMOb3pU\">YouTube - LATENT_AI_Explained</a> | <a href=\"https://neurips.cc/virtual/2026/poster/152252\">NeurIPS</a> | <a href=\"https://jawlah.co/en/69123\">Jawlah</a> | <a href=\"https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies\">Unite.AI</a> | <a href=\"https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress\">Gates Notes</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261206.mp3",
+    "size": 9889197,
+    "guid": "ia-au-carre-2026-12-06",
+    "duration": "00:15:00"
   }
 ]
