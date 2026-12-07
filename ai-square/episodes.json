@@ -1278,5 +1278,15 @@
     "size": 4400013,
     "guid": "ai-square-2026-12-06",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 129,
+    "date": "2026-12-07T08:30:00",
+    "title": "AI Squared #129 — 07/12/2026",
+    "description": "On the program: AI security threats, quantum cryptography breakthroughs, and Microsoft's open-source tool outperforming proprietary frameworks.\n\n📰 Sources : <a href=\"https://www.facebook.com/bangkokpost/posts/microsoft-announced-at-its-ignite-2026-conference-that-it-is-transitioning-micro/1617443373761753\">Bangkok Post</a> | <a href=\"https://skphd.medium.com/top-30-ai-agent-orchestration-frameworks-interview-questions-and-answers-for-2027-31d113b46253\">Medium</a> | <a href=\"https://dev.to/max_quimby/the-mcp-backlash-has-data-now-1dj5\">DEV Community</a> | <a href=\"https://cryptobriefing.com/ai-agents-misreport-success-under-pressure\">Crypto Briefing</a> | <a href=\"https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html\">CNBC</a> | <a href=\"https://tech.yahoo.com/ai/chatgpt/articles/model-cheats-low-stakes-tasks-160500907.html\">Yahoo Tech / Gray Swan</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261207.mp3",
+    "size": 4587645,
+    "guid": "ai-square-2026-12-07",
+    "duration": "00:15:00"
   }
 ]

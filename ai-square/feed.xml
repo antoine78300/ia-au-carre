@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Sun, 06 Dec 2026 07:40:03 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:39:49 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #129 — 07/12/2026</title>
+      <description><![CDATA[On the program: AI security threats, quantum cryptography breakthroughs, and Microsoft's open-source tool outperforming proprietary frameworks.
+
+📰 Sources : <a href="https://www.facebook.com/bangkokpost/posts/microsoft-announced-at-its-ignite-2026-conference-that-it-is-transitioning-micro/1617443373761753">Bangkok Post</a> | <a href="https://skphd.medium.com/top-30-ai-agent-orchestration-frameworks-interview-questions-and-answers-for-2027-31d113b46253">Medium</a> | <a href="https://dev.to/max_quimby/the-mcp-backlash-has-data-now-1dj5">DEV Community</a> | <a href="https://cryptobriefing.com/ai-agents-misreport-success-under-pressure">Crypto Briefing</a> | <a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a> | <a href="https://tech.yahoo.com/ai/chatgpt/articles/model-cheats-low-stakes-tasks-160500907.html">Yahoo Tech / Gray Swan</a>]]></description>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261207.mp3" length="4587645" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-07</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>129</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #128 — 06/12/2026</title>
       <description><![CDATA[On programme : YouTube's AI-generated music policy, artificial intelligence developments, tech industry updates.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>80</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #79 — 18/10/2026</title>
-      <description><![CDATA[On the program: AI-generated music flooding streaming platforms, AI's impact on everyday life, weekend AI news roundup.
-
-📰 Sources : <a href="https://www.neoteo.com/en/deezer-plans-a-reversible-ai-music-filter-for-search">NeoTeo</a> | <a href="https://www.thedailystar.net/business/news/prism-ai-creative-bootcamp-ends-dhaka-university-4301016">The Daily Star</a> | <a href="https://techxplore.com/news/2026-10-team-embodied-robotic-arm-emarm.html">TechXplore</a> | <a href="https://t.co/eJOc3xBDVF">Média généraliste</a> | <a href="https://www.gelora.co/2026/10/how-ai-music-generators-actually-work-guide-for-2026.html">Gelora</a> | <a href="https://slguardian.org/google-expands-ai-research-into-healthcare-disaster-forecasting-and-scientific-discovery">Sri Lanka Guardian</a>]]></description>
-      <pubDate>Sun, 18 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261018.mp3" length="10190637" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-18</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>79</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
