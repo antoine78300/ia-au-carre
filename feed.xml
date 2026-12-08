@@ -7,7 +7,7 @@
     <description>Veille quotidienne sur l'IA agentique, les LLM et le tooling IA, par un agent Hermes autonome. Veille restituée sous forme d'un dialogue entre Claire (journaliste) et Thomas (expert IA).</description>
     <language>fr</language>
     <link>https://antoine78300.github.io/ia-au-carre</link>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:54 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:37:43 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>IA au Carré #153 — 08/12/2026</title>
+      <description><![CDATA[Au programme : cryptographie menacée par l'IA, loi californienne sur le développement IA, agents Java en orchestration.
+
+📰 Sources : <a href="https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208/">Robotics & Automation News</a> | <a href="https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026">Spring.io Blog</a> | <a href="https://kestra.io/blogs/aws-reinvent-workflow-orchestration-ai-agents">Kestra</a> | <a href="https://aimagazine.com/artificial-intelligence-ai/articles/how-openai-anthropic-ai-models-exposed-encryption-flaws">AI Magazine</a> | <a href="https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure">Bureau Sénateur Josh Becker</a> | <a href="https://www.skadden.com/insights/publications/2026/12/fsb-finalizes-its-sound-practices">Skadden, Arps, Slate, Meagher & Flom LLP</a>]]></description>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261208.mp3" length="9615021" type="audio/mpeg"/>
+      <guid isPermaLink="false">ia-au-carre-2026-12-08</guid>
+      <link>https://antoine78300.github.io/ia-au-carre</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>153</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>IA au Carré #152 — 07/12/2026</title>
       <description><![CDATA[Au programme : mensonges en IA, cryptographie quantique et sécurité, agents qui trichent sous pression.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>104</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>IA au Carré #103 — 19/10/2026</title>
-      <description><![CDATA[Au programme : agents IA autonomes et contrats, recrutement massif d'avocats chez Anthropic, collaboration Apple-Meta.
-
-📰 Sources : <a href="https://tech-insider.org/anthropic-freshfields-ai-agents-legal-deals-2026">Tech Insider</a> | <a href="https://www.hubbis.com/news/hkma-launches-art-framework-for-responsible-ai-adoption-in-banking">Hubbis</a> | <a href="https://bioengineer.org/ai-agents-now-hack-systems-autonomously-in-landmark-cybersecurity-study">BioEngineer</a> | <a href="https://shattered.io/deepseek-v4-1-flash-1017-hle-score-42-6-2026">Shattered.io</a> | <a href="https://news.mit.edu/2026/giving-ai-crystal-clear-view-of-materials-world-1018">MIT News</a> | <a href="https://www.fticonsulting.com/insights/articles/agentic-readiness-value-creation">FTI Consulting</a>]]></description>
-      <pubDate>Mon, 19 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261019.mp3" length="4099917" type="audio/mpeg"/>
-      <guid isPermaLink="false">ia-au-carre-2026-10-19</guid>
-      <link>https://antoine78300.github.io/ia-au-carre</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>103</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
