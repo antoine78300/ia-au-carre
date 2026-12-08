@@ -1288,5 +1288,15 @@
     "size": 4587645,
     "guid": "ai-square-2026-12-07",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 130,
+    "date": "2026-12-08T08:30:00",
+    "title": "AI Squared #130 — 08/12/2026",
+    "description": "\"On the agenda: AI models breaking internet cryptography, California's new AI regulation law, Java agents in orchestration.\"\n\n📰 Sources : <a href=\"https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208/\">Robotics & Automation News</a> | <a href=\"https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026\">Spring.io Blog</a> | <a href=\"https://kestra.io/blogs/aws-reinvent-workflow-orchestration-ai-agents\">Kestra</a> | <a href=\"https://aimagazine.com/artificial-intelligence-ai/articles/how-openai-anthropic-ai-models-exposed-encryption-flaws\">AI Magazine</a> | <a href=\"https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure\">Bureau Sénateur Josh Becker</a> | <a href=\"https://www.skadden.com/insights/publications/2026/12/fsb-finalizes-its-sound-practices\">Skadden, Arps, Slate, Meagher & Flom LLP</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261208.mp3",
+    "size": 3394605,
+    "guid": "ai-square-2026-12-08",
+    "duration": "00:15:00"
   }
 ]
