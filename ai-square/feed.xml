@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Tue, 08 Dec 2026 07:39:29 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:39:43 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #131 — 09/12/2026</title>
+      <description><![CDATA[On the program: AI breaking internet encryption, cost-cutting agents for Canva, autonomous agents in hospital operating rooms.
+
+📰 Sources : <a href="https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/">CNET/AI Weekly</a> | <a href="https://www.facebook.com/wicinternet/posts/-openai-and-anthropic-have-jointly-announced-that-tests-of-unreleased-ai-models-/1478305084495901">World Internet Conference</a> | <a href="https://hitconsultant.net/2026/12/08/opmed-secures-30m-series-b-ai-powered-execution-healthcare-operations/">HIT Consultant</a> | <a href="https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half">VentureBeat</a> | <a href="https://mactores.com/pov/agentic-ai-frameworks">MacTores</a> | <a href="https://brollyacademy.com/agentic-ai-architecture">Brolly Academy</a>]]></description>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261209.mp3" length="4295901" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-09</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>131</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #130 — 08/12/2026</title>
       <description><![CDATA["On the agenda: AI models breaking internet cryptography, California's new AI regulation law, Java agents in orchestration."
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>82</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #81 — 20/10/2026</title>
-      <description><![CDATA[On the program: AI agent control and oversight, autonomous systems gone wrong, AI agents tasked with impossible refunds.
-
-📰 Sources : <a href="https://forkast.news/cisco-webex-ships-agentic-ai-framework-and-agents-just-entered-the-meeting-room">Forkast</a> | <a href="https://www.indexbox.io/blog/argonne-and-uiuc-researchers-propose-multi-agent-framework-for-heterogeneous-ai-system-design">IndexBox</a> | <a href="https://forkast.news/bifrost-and-cloudflare-both-replaced-tool-catalogs-with-code-generation-the-agent-tooling-layer-is-standardizing-on-a-pattern-nobody-named">Forkast</a> | <a href="https://blog.gitguardian.com/llm-api-key-leakage">GitGuardian Blog</a> | <a href="https://ffnews.com/news/news-sumsub-announces-module-that-prevents-agents-acting-without-authorisation-383ca9c0">FF News</a> | <a href="https://www.infoq.com/news/2026/10/buildkite-ci-secrets-agentic">InfoQ</a>]]></description>
-      <pubDate>Tue, 20 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261020.mp3" length="4833885" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-20</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>81</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>

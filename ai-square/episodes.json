@@ -1298,5 +1298,15 @@
     "size": 3394605,
     "guid": "ai-square-2026-12-08",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 131,
+    "date": "2026-12-09T08:30:00",
+    "title": "AI Squared #131 — 09/12/2026",
+    "description": "On the program: AI breaking internet encryption, cost-cutting agents for Canva, autonomous agents in hospital operating rooms.\n\n📰 Sources : <a href=\"https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/\">CNET/AI Weekly</a> | <a href=\"https://www.facebook.com/wicinternet/posts/-openai-and-anthropic-have-jointly-announced-that-tests-of-unreleased-ai-models-/1478305084495901\">World Internet Conference</a> | <a href=\"https://hitconsultant.net/2026/12/08/opmed-secures-30m-series-b-ai-powered-execution-healthcare-operations/\">HIT Consultant</a> | <a href=\"https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half\">VentureBeat</a> | <a href=\"https://mactores.com/pov/agentic-ai-frameworks\">MacTores</a> | <a href=\"https://brollyacademy.com/agentic-ai-architecture\">Brolly Academy</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261209.mp3",
+    "size": 4295901,
+    "guid": "ai-square-2026-12-09",
+    "duration": "00:15:00"
   }
 ]
