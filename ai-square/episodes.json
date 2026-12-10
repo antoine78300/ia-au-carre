@@ -1308,5 +1308,15 @@
     "size": 4295901,
     "guid": "ai-square-2026-12-09",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 132,
+    "date": "2026-12-10T08:30:00",
+    "title": "AI Squared #132 — 10/12/2026",
+    "description": "On the programme: Google's Gemini agent integrating competitors' models, Chinese cybersecurity concerns, AI agent traffic surge.\n\n📰 Sources : <a href=\"https://www.vijil.ai/learn/agentic-ai-governance\">Vijil.ai</a> | <a href=\"https://www.prnewswire.com/news-releases/advancing-the-agentic-world-huawei-showcases-latest-innovations-at-gitex-global-2026-302961626.html\">PRNewswire</a> | <a href=\"https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent\">Google Cloud Blog</a> | <a href=\"https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html\">PRNewswire</a> | <a href=\"https://discuss.ai.google.dev/t/bringing-health-ai-to-the-edge-with-medgemma-2/211355\">Google AI Developers Forum</a> | <a href=\"https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/\">Infosecurity Magazine</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261210.mp3",
+    "size": 4513485,
+    "guid": "ai-square-2026-12-10",
+    "duration": "00:15:00"
   }
 ]
