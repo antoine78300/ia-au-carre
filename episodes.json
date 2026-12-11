@@ -1548,5 +1548,15 @@
     "size": 10128045,
     "guid": "ia-au-carre-2026-12-10",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 156,
+    "date": "2026-12-11T08:30:00",
+    "title": "IA au Carré #156 — 11/12/2026",
+    "description": "Au programme : agents IA s'auto-modifiant, levées de fonds massives en IA, frontière logiciel-robot qui s'efface.\n\n📰 Sources : <a href=\"https://www.desmoinesregister.com/press-release/story/162742/singapore-ai-researchers-release-local-laboratory-for-self-modifying-artificial-intelligence/\">Detroit Free Press / EINPresswire</a> | <a href=\"https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella\">The Next Web</a> | <a href=\"https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure\">The Next Web</a> | <a href=\"https://www.trellix.com/blogs/research/artex-and-the-rise-of-agentic-ai-exploitation-frameworks\">Trellix</a> | <a href=\"https://uk.finance.yahoo.com/news/agentic-ai-developer-ecosystem-sdk-155400572.html\">Yahoo Finance</a> | <a href=\"https://www.instagram.com/reel/DgwFQtPP38M\">Instagram (Venkat)</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261211.mp3",
+    "size": 11288877,
+    "guid": "ia-au-carre-2026-12-11",
+    "duration": "00:15:00"
   }
 ]
