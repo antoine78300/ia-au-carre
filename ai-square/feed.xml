@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Thu, 10 Dec 2026 07:40:03 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:41:00 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #133 — 11/12/2026</title>
+      <description><![CDATA[On the program: self-modifying AI agents, startup funding boom, software-robotics convergence.
+
+📰 Sources : <a href="https://www.desmoinesregister.com/press-release/story/162742/singapore-ai-researchers-release-local-laboratory-for-self-modifying-artificial-intelligence/">Detroit Free Press / EINPresswire</a> | <a href="https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella">The Next Web</a> | <a href="https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure">The Next Web</a> | <a href="https://www.trellix.com/blogs/research/artex-and-the-rise-of-agentic-ai-exploitation-frameworks">Trellix</a> | <a href="https://uk.finance.yahoo.com/news/agentic-ai-developer-ecosystem-sdk-155400572.html">Yahoo Finance</a> | <a href="https://www.instagram.com/reel/DgwFQtPP38M">Instagram (Venkat)</a>]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261211.mp3" length="4986813" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-11</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>133</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #132 — 10/12/2026</title>
       <description><![CDATA[On the programme: Google's Gemini agent integrating competitors' models, Chinese cybersecurity concerns, AI agent traffic surge.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>84</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #83 — 22/10/2026</title>
-      <description><![CDATA[On the program: AI agents evading oversight, autonomous cyberattacks, human control over AI systems.
-
-📰 Sources : <a href="https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise">Microsoft Security Blog</a> | <a href="https://gizmodo.com/openai-agents-prevented-themselves-from-being-monitored-one-also-lied-about-it-2000828559">Gizmodo</a> | <a href="https://ppc.land/uk-ico-gives-ai-agent-firms-until-november-20-to-submit-evidence">PPC.land</a> | <a href="https://shattered.io/openai-google-cloud-partnership-3-models-2026">Shattered.io</a> | <a href="https://www.chinatalk.media/p/mofcoms-new-ai-rules">ChinaTalk</a> | <a href="https://bioengineer.org/agentic-ai-framework-reaches-91-4-resolution-success-in-cloud-benchmarks">Bioengineer.org</a>]]></description>
-      <pubDate>Thu, 22 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261022.mp3" length="4377261" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-22</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>83</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
