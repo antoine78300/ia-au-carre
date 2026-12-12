@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Fri, 11 Dec 2026 07:41:00 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:40:22 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #134 — 12/12/2026</title>
+      <description><![CDATA[On the program: China's embodied AI robots, nationwide robotics training infrastructure, real-world AI deployment.
+
+📰 Sources : <a href="https://en.people.cn/n3/2026/1211/c90000-20528520.html">People's Daily Online</a> | <a href="https://chemanager-online.com/en/news/abbvie-and-latent-labs-partner-on-ai-designed-biologics">CHEManager</a> | <a href="https://www.facebook.com/YourEdm/posts/tidal-begins-removing-fully-ai-generated-musictidal-is-officially-removing-fully/1619613623543497">Your EDM (Facebook)</a> | <a href="https://www.facebook.com/XPengMotorsGlobal/posts/a-new-chapter-in-xpengs-global-physical-ai-journey-this-december-xpeng-officiall/1233707338985013">XPENG (Facebook)</a> | <a href="https://en.yenisafak.com/technology/ai-drives-healthcare-shift-from-drug-discovery-to-early-diagnosis-3726593">Science News / Yeni Şafak</a> | <a href="https://www.sciencenews.org/article/ai-smellorator-scents">Science News</a>]]></description>
+      <pubDate>Sat, 12 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261212.mp3" length="4378845" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-12</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>134</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #133 — 11/12/2026</title>
       <description><![CDATA[On the program: self-modifying AI agents, startup funding boom, software-robotics convergence.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>85</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #84 — 23/10/2026</title>
-      <description><![CDATA[On the program: AI-powered government services, AI-driven cybersecurity threats, and AI safety guardrails.
-
-📰 Sources : <a href="https://www.darkreading.com/cybersecurity-operations/uae-transitions-50-government-services-agentic-ai">Dark Reading</a> | <a href="https://www.csoonline.com/article/4239028/china-linked-hackers-used-agentic-ai-in-attack-on-2250-microsoft-365-tenants.html">CSO Online</a> | <a href="https://www.mykxlg.com/online_features/press_releases/martingale-launches-raven-alpha-model-for-ai-drift-detection/article_ab2dc3af-6d4c-5b0f-8c8f-7fc9d0d6a35e.html">mykxlg.com</a> | <a href="https://aws.amazon.com/blogs/machine-learning/announcing-new-ways-to-customize-models-with-sagemaker-ai-without-managing-gpus">AWS Machine Learning Blog</a> | <a href="https://www.elliptic.co/insights/ai-agent-governance">Elliptic</a> | <a href="https://www.digitaljournal.com/pr/news/newsfile/gryphon-citadel-introduces-strategic-reflex-1557827848.html">Digital Journal</a>]]></description>
-      <pubDate>Fri, 23 Oct 2026 06:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261023.mp3" length="2580141" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-23</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>84</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>

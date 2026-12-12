@@ -1328,5 +1328,15 @@
     "size": 4986813,
     "guid": "ai-square-2026-12-11",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 134,
+    "date": "2026-12-12T08:30:00",
+    "title": "AI Squared #134 — 12/12/2026",
+    "description": "On the program: China's embodied AI robots, nationwide robotics training infrastructure, real-world AI deployment.\n\n📰 Sources : <a href=\"https://en.people.cn/n3/2026/1211/c90000-20528520.html\">People's Daily Online</a> | <a href=\"https://chemanager-online.com/en/news/abbvie-and-latent-labs-partner-on-ai-designed-biologics\">CHEManager</a> | <a href=\"https://www.facebook.com/YourEdm/posts/tidal-begins-removing-fully-ai-generated-musictidal-is-officially-removing-fully/1619613623543497\">Your EDM (Facebook)</a> | <a href=\"https://www.facebook.com/XPengMotorsGlobal/posts/a-new-chapter-in-xpengs-global-physical-ai-journey-this-december-xpeng-officiall/1233707338985013\">XPENG (Facebook)</a> | <a href=\"https://en.yenisafak.com/technology/ai-drives-healthcare-shift-from-drug-discovery-to-early-diagnosis-3726593\">Science News / Yeni Şafak</a> | <a href=\"https://www.sciencenews.org/article/ai-smellorator-scents\">Science News</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261212.mp3",
+    "size": 4378845,
+    "guid": "ai-square-2026-12-12",
+    "duration": "00:15:00"
   }
 ]
