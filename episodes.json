@@ -1568,5 +1568,15 @@
     "size": 9677229,
     "guid": "ia-au-carre-2026-12-12",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 158,
+    "date": "2026-12-13T08:30:00",
+    "title": "IA au Carré #158 — 13/12/2026",
+    "description": "Au programme : robots dans le monde réel, IA contre le vieillissement, recherche d'Anthropic.\n\n📰 Sources : <a href=\"https://aiweekly.co/alerts/anthropics-kaplan-calls-biology-its-highest-priority-in-nature\">AI Weekly / Nature</a> | <a href=\"https://www.techtimes.vn/en/openai-environmental-impact-openai-reports-per-query-energy-and-water-use-but-om/\">TechTimes Vietnam</a> | <a href=\"https://www.moomoo.com/news/post/1007452513/large-model-enterprises-explore-embodied-intelligence-data-demands-precede-public\">moomoo</a> | <a href=\"https://runtimewire.com/article/kurzweil-expects-medicine-to-outrun-aging-by-2032\">RuntimeWire</a> | <a href=\"https://www.mdpi.com/journal/eng/special_issues/50N1RM78I0\">MDPI Engineering</a> | <a href=\"https://www.universityworldnews.com/post.php?story=2026121109564686\">University World News</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261213.mp3",
+    "size": 9708717,
+    "guid": "ia-au-carre-2026-12-13",
+    "duration": "00:15:00"
   }
 ]
