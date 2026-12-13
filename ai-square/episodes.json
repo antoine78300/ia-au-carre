@@ -1338,5 +1338,15 @@
     "size": 4378845,
     "guid": "ai-square-2026-12-12",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 135,
+    "date": "2026-12-13T08:30:00",
+    "title": "AI Squared #135 — 13/12/2026",
+    "description": "On the programme : robots learning physical skills, AI breakthroughs in anti-aging research, insights from Anthropic's Chief Science Officer.\n\n📰 Sources : <a href=\"https://aiweekly.co/alerts/anthropics-kaplan-calls-biology-its-highest-priority-in-nature\">AI Weekly / Nature</a> | <a href=\"https://www.techtimes.vn/en/openai-environmental-impact-openai-reports-per-query-energy-and-water-use-but-om/\">TechTimes Vietnam</a> | <a href=\"https://www.moomoo.com/news/post/1007452513/large-model-enterprises-explore-embodied-intelligence-data-demands-precede-public\">moomoo</a> | <a href=\"https://runtimewire.com/article/kurzweil-expects-medicine-to-outrun-aging-by-2032\">RuntimeWire</a> | <a href=\"https://www.mdpi.com/journal/eng/special_issues/50N1RM78I0\">MDPI Engineering</a> | <a href=\"https://www.universityworldnews.com/post.php?story=2026121109564686\">University World News</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261213.mp3",
+    "size": 4545885,
+    "guid": "ai-square-2026-12-13",
+    "duration": "00:15:00"
   }
 ]
