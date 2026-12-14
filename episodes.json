@@ -1578,5 +1578,15 @@
     "size": 9708717,
     "guid": "ia-au-carre-2026-12-13",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 159,
+    "date": "2026-12-14T08:30:00",
+    "title": "IA au Carré #159 — 14/12/2026",
+    "description": "Au programme : Model 7 d'Anthropic inquiète les chercheurs, cybersécurité en transformation, bataille des agents IA en e-commerce.\n\n📰 Sources : <a href=\"https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma\">Practical Ecommerce</a> | <a href=\"https://www.govtech.com/blogs/lohrmann-on-cybersecurity/2026-in-review-the-year-that-cybersecurity-went-autonomous\">GovTech</a> | <a href=\"https://www.nature.com/collections/gaejiiicah/participating-journals\">Nature</a> | <a href=\"https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence\">Axios</a> | <a href=\"https://www.langchain.com/blog\">LangChain</a> | <a href=\"https://pulse2.com/google-expands-gemini-agent-globally-with-enterprise-ai-automation-and-new-model-integrations\">Pulse2</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261214.mp3",
+    "size": 9885357,
+    "guid": "ia-au-carre-2026-12-14",
+    "duration": "00:15:00"
   }
 ]
