@@ -1588,5 +1588,15 @@
     "size": 9885357,
     "guid": "ia-au-carre-2026-12-14",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 160,
+    "date": "2026-12-15T08:30:00",
+    "title": "IA au Carré #160 — 15/12/2026",
+    "description": "Au programme : guerre des agents vocaux (Google, OpenAI, Deutsche Telekom), déploiement mondial de Gemini 4 Live, IA agentique comme nouveau champ de bataille commercial.\n\n📰 Sources : <a href=\"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent\">Google Blog</a> | <a href=\"https://9to5mac.com/2026/12/14/openai-skydive-computer-use\">9to5Mac</a> | <a href=\"https://emergent.sh/learn/best-ai-agent-frameworks\">Emergent.sh</a> | <a href=\"https://mitsloan.mit.edu/ideas-made-to-matter/a-look-back-year-research-ai-and-work\">MIT Sloan</a> | <a href=\"https://www.extern.com/post/best-agentic-ai-courses-guide\">Extern</a> | <a href=\"https://www.jmis-web.org/cfps/JMIS_CfP_Agentic_Organizations.pdf\">Journal of Management Information Systems</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261215.mp3",
+    "size": 9760941,
+    "guid": "ia-au-carre-2026-12-15",
+    "duration": "00:15:00"
   }
 ]
