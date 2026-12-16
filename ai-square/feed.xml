@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Tue, 15 Dec 2026 07:39:55 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:39:16 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #138 — 16/12/2026</title>
+      <description><![CDATA[On the program: Anthropic's 43,000 AI agents, developer tools revolution, and whether more AI agents equals better performance.
+
+📰 Sources : <a href="https://markets.ft.com/data/announce/detail?dockey=600-202612142203PR_NEWS_USPRX____HK19682-1">Financial Times</a> | <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages">Tom's Hardware</a> | <a href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/">TechCrunch</a> | <a href="https://cybernews.com/ai-news/deepseek-flash-release-breaking-records">Cybernews</a> | <a href="https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision">VentureBeat</a> | <a href="https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out">Simons Foundation</a>]]></description>
+      <pubDate>Wed, 16 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261216.mp3" length="3631053" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-16</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>138</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #137 — 15/12/2026</title>
       <description><![CDATA["At programme: voice agent wars, agentic AI commercialization, Google's Gemini agent expansion."
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>89</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #88 — 27/10/2026</title>
-      <description><![CDATA[At programme: AI agents solving advanced mathematics, major security breach affecting developers, tools transforming law and semiconductors.
-
-📰 Sources : <a href="https://www.desmoinesregister.com/press-release/story/144176/aspire-systems-named-finalist-in-two-categories-at-the-isg-software-innovation-awards-emea-2026">The Des Moines Register</a> | <a href="https://www.infoq.com/news/2026/10/agntcon-mcpcon-2026">InfoQ</a> | <a href="https://www.techzine.eu/blogs/analytics/145285/cisco-model-foundry-aims-to-combine-ai-performance-and-trust">Techzine Global</a> | <a href="https://www.law.com/legaltechnews/2026/10/26/clio-announces-revamped-platform-agentic-ai-drafting-additional-ai-capabilities">Law.com</a> | <a href="https://vmblog.com/qa/f5-at-kubecon-cloudnativecon-na-2026-securing-ai-inference-and-agentic-traffic-in-kubernetes">VMblog</a> | <a href="https://www.marktechpost.com/2026/10/26/tsinghua-akv-kv-cache-engineering-llm-agents">MarkTechPost</a>]]></description>
-      <pubDate>Tue, 27 Oct 2026 07:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261027.mp3" length="3650925" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-27</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>88</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>

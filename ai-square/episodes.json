@@ -1368,5 +1368,15 @@
     "size": 4383741,
     "guid": "ai-square-2026-12-15",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 138,
+    "date": "2026-12-16T08:30:00",
+    "title": "AI Squared #138 — 16/12/2026",
+    "description": "On the program: Anthropic's 43,000 AI agents, developer tools revolution, and whether more AI agents equals better performance.\n\n📰 Sources : <a href=\"https://markets.ft.com/data/announce/detail?dockey=600-202612142203PR_NEWS_USPRX____HK19682-1\">Financial Times</a> | <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages\">Tom's Hardware</a> | <a href=\"https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/\">TechCrunch</a> | <a href=\"https://cybernews.com/ai-news/deepseek-flash-release-breaking-records\">Cybernews</a> | <a href=\"https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision\">VentureBeat</a> | <a href=\"https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out\">Simons Foundation</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261216.mp3",
+    "size": 3631053,
+    "guid": "ai-square-2026-12-16",
+    "duration": "00:15:00"
   }
 ]
