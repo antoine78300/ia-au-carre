@@ -1608,5 +1608,15 @@
     "size": 9032493,
     "guid": "ia-au-carre-2026-12-16",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 162,
+    "date": "2026-12-17T08:30:00",
+    "title": "IA au Carré #162 — 17/12/2026",
+    "description": "Au programme : Gemini Titanium de Google, cybersécurité IA, agents intelligents.\n\n📰 Sources : <a href=\"https://drj.com/industry_news/auvik-advances-agentic-ai-for-it-management-in-2026-narrowing-the-gap-between-ai-ambition-and-readiness\">DRJ</a> | <a href=\"https://arxiv.org/html/2612.23474v1\">arXiv</a> | <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense\">CNBC / Blog Google</a> | <a href=\"https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace\">Google Workspace Blog</a> | <a href=\"https://itbrief.co.uk/story/adobe-launches-tools-for-ai-agents-in-online-shopping\">IT Brief</a> | <a href=\"https://news.adobe.com/news/2026/12/adobe-unveils-new-tools\">Adobe News</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261217.mp3",
+    "size": 9778989,
+    "guid": "ia-au-carre-2026-12-17",
+    "duration": "00:15:00"
   }
 ]
