@@ -1618,5 +1618,15 @@
     "size": 9778989,
     "guid": "ia-au-carre-2026-12-17",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 163,
+    "date": "2026-12-18T08:30:00",
+    "title": "IA au Carré #163 — 18/12/2026",
+    "description": "Au programme : fondation multivendeur pour unifier les agents IA, modèles plus petits mais plus puissants, alertes de sécurité.\n\n📰 Sources : <a href=\"https://hitconsultant.net/2026/12/17/sharp-healthcare-wellstack-partner-modernize-enterprise-data-analytics-agentic-ai/\">HIT Consultant</a> | <a href=\"https://www.linkedin.com/top-content/technology/open-source-software-trends/adoption-trends-in-open-agent-protocols\">LinkedIn</a> | <a href=\"https://zeronetworks.com/blog/ai-is-creating-a-new-east-west-network\">Zero Networks</a> | <a href=\"https://www.dwt.com/blogs/financial-services-law-advisor/2026/12/ny-dfs-rfi-on-consumer-facing-agentic-ai\">Davis Wright Tremaine</a> | <a href=\"https://mistral.ai/news/mistral-5\">Mistral AI</a> | <a href=\"https://securityboulevard.com/2026/12/mapping-prompt-injection-in-email-40-places-to-hide-an-instruction\">Security Boulevard</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261218.mp3",
+    "size": 10740909,
+    "guid": "ia-au-carre-2026-12-18",
+    "duration": "00:15:00"
   }
 ]
