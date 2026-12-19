@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Fri, 18 Dec 2026 07:42:15 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:40:42 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #141 — 19/12/2026</title>
+      <description><![CDATA[On the agenda: Google's 2026 year-in-review, agentic science era, AI industry developments.
+
+📰 Sources : <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review">Google Blog</a> | <a href="https://finance.yahoo.com/technology/ai/articles/agibot-expands-real-world-robotics-090900476.html">Yahoo Finance / AGIBOT</a> | <a href="https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts">Stanford HAI</a> | <a href="https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/">PC Gamer</a> | <a href="https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980">Robotics and Automation News</a> | <a href="https://news.stonybrook.edu/university/nature-highlights-stony-brook-researchers-using-ai-to-help-robots-think-on-their-feet">Stony Brook University / Nature</a>]]></description>
+      <pubDate>Sat, 19 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261219.mp3" length="4710621" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2026-12-19</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>141</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #140 — 18/12/2026</title>
       <description><![CDATA[On the program: unified AI agent foundation, smaller models' breakthrough performance, security findings for technologists.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>92</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #91 — 30/10/2026</title>
-      <description><![CDATA[On the program: OpenAI's updated Model Spec, agentic AI applications, AI regulatory developments.
-
-📰 Sources : <a href="https://www.globenewswire.com/news-release/2026/10/29/3391486/0/en/arctic-wolf-named-a-leader-in-2026-qks-spark-matrix-for-ai-soc-automation.html">GlobeNewswire</a> | <a href="https://bioengineer.org/ai-agents-get-personalities-scientists-propose-big-five-traits-as-design-parameters">BioEngineer / Scienmag</a> | <a href="https://www.biometricupdate.com/202610/china-looks-to-bring-ai-agents-into-the-digital-identity-rulebook">Biometric Update</a> | <a href="https://www.kitsapsun.com/press-release/story/818113/pointguard-ai-launches-ai-gateway-to-secure-enterprise-ai-at-scale">Kitsap Sun</a> | <a href="https://www.law.com/legaltechnews/2026/10/29/everlaw-unveils-new-agentic-ai-feature-review-management-offering-/">Law.com</a> | <a href="https://techcrunch.com/2026/10/29/rivian-expands-joint-venture-with-vw-to-include-ai-assistant/">TechCrunch</a>]]></description>
-      <pubDate>Fri, 30 Oct 2026 07:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261030.mp3" length="4292877" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-10-30</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>91</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>

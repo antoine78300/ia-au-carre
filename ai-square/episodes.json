@@ -1398,5 +1398,15 @@
     "size": 4587933,
     "guid": "ai-square-2026-12-18",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 141,
+    "date": "2026-12-19T08:30:00",
+    "title": "AI Squared #141 — 19/12/2026",
+    "description": "On the agenda: Google's 2026 year-in-review, agentic science era, AI industry developments.\n\n📰 Sources : <a href=\"https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review\">Google Blog</a> | <a href=\"https://finance.yahoo.com/technology/ai/articles/agibot-expands-real-world-robotics-090900476.html\">Yahoo Finance / AGIBOT</a> | <a href=\"https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts\">Stanford HAI</a> | <a href=\"https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/\">PC Gamer</a> | <a href=\"https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980\">Robotics and Automation News</a> | <a href=\"https://news.stonybrook.edu/university/nature-highlights-stony-brook-researchers-using-ai-to-help-robots-think-on-their-feet\">Stony Brook University / Nature</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261219.mp3",
+    "size": 4710621,
+    "guid": "ai-square-2026-12-19",
+    "duration": "00:15:00"
   }
 ]
