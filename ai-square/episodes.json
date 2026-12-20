@@ -1408,5 +1408,15 @@
     "size": 4710621,
     "guid": "ai-square-2026-12-19",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 142,
+    "date": "2026-12-20T08:30:00",
+    "title": "AI Squared #142 — 20/12/2026",
+    "description": "On the program: GPT-6.3's robotic manipulation failures, AI challenges in precision tasks, OpenAI's multimodal model limitations.\n\n📰 Sources : <a href=\"https://finance.biggo.com/news/4422d98d-0002-4bab-b98d-f5ee18819036\">BigGo Finance</a> | <a href=\"https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032\">Robotics and Automation News</a> | <a href=\"https://timesofindia.indiatimes.com/science/earth/ai-could-push-cumulative-global-carbon-emissions-11-above-baseline-by-2040-or-help-bring-them-1-4-below-it-a-new-study-shows-how-the-technologys-growth-energy-demand-and-climate-policies-could-determine-which-future-unfolds/articleshow/136873184.cms\">Times of India</a> | <a href=\"https://wersm.com/meta-muse-video-image-2-creative-tools\">WERSM</a> | <a href=\"https://www.facebook.com/globaltimesnews/posts/inpicschinas-x-humanoid-on-saturday-unveiled-a-five-year-plan-to-commit-3-billio/1765590958946437\">Global Times</a> | <a href=\"http://www.sciencedaily.com/releases/2026/12/261217201312.htm\">Science Daily</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261220.mp3",
+    "size": 4391517,
+    "guid": "ai-square-2026-12-20",
+    "duration": "00:15:00"
   }
 ]
