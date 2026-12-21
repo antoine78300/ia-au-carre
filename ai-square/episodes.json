@@ -1418,5 +1418,15 @@
     "size": 4391517,
     "guid": "ai-square-2026-12-20",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 143,
+    "date": "2026-12-21T08:30:00",
+    "title": "AI Squared #143 — 21/12/2026",
+    "description": "On the program: Anthropic's funding surge, AI research restrictions, autonomous cybersecurity threats.\n\n📰 Sources : <a href=\"https://www.rescana.com/learn/artex-ai-supply-chain-attacks\">Rescana</a> | <a href=\"https://mlq.ai/news/anthropics-seven-co-founders-now-hold-about-37-billion-each-on-paper/\">MLQ.ai</a> | <a href=\"https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\">CNBC</a> | <a href=\"https://mlq.ai/news/ai-models-shipped-this-week-gemini-helium-gpt-live-12-and-mistral-5\">MLQ.ai</a> | <a href=\"https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks\">MarkTechPost</a> | <a href=\"https://www.instagram.com/p/DhK8ChGoEuU\">Perkitech (Instagram)</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261221.mp3",
+    "size": 4144125,
+    "guid": "ai-square-2026-12-21",
+    "duration": "00:15:00"
   }
 ]
