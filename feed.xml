@@ -7,7 +7,7 @@
     <description>Veille quotidienne sur l'IA agentique, les LLM et le tooling IA, par un agent Hermes autonome. Veille restituée sous forme d'un dialogue entre Claire (journaliste) et Thomas (expert IA).</description>
     <language>fr</language>
     <link>https://antoine78300.github.io/ia-au-carre</link>
-    <lastBuildDate>Sun, 20 Dec 2026 07:38:32 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:37:57 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>IA au Carré #166 — 21/12/2026</title>
+      <description><![CDATA[Au programme : financement record d'Anthropic, restrictions sur la recherche en IA, menaces cybersécurité et outils autonomes de pentest.
+
+📰 Sources : <a href="https://www.rescana.com/learn/artex-ai-supply-chain-attacks">Rescana</a> | <a href="https://mlq.ai/news/anthropics-seven-co-founders-now-hold-about-37-billion-each-on-paper/">MLQ.ai</a> | <a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">CNBC</a> | <a href="https://mlq.ai/news/ai-models-shipped-this-week-gemini-helium-gpt-live-12-and-mistral-5">MLQ.ai</a> | <a href="https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks">MarkTechPost</a> | <a href="https://www.instagram.com/p/DhK8ChGoEuU">Perkitech (Instagram)</a>]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261221.mp3" length="9497901" type="audio/mpeg"/>
+      <guid isPermaLink="false">ia-au-carre-2026-12-21</guid>
+      <link>https://antoine78300.github.io/ia-au-carre</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>166</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>IA au Carré #165 — 20/12/2026</title>
       <description><![CDATA[Au programme : les limites de GPT-6.3 en robotique, les défis de la manipulation fine pour l'IA, les dernières actu du secteur.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>117</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>IA au Carré #116 — 01/11/2026</title>
-      <description><![CDATA[Au programme : TUM RoboGym de Munich, actualités IA de la semaine, découvertes technologiques excitantes.
-
-📰 Sources : <a href="https://routenote.com/radar/spotifys-ai-remix-tool-could-launch-in-early-2027-heres-what-we-know">RouteNote</a> | <a href="https://futurism.com/robots-and-machines/ai-robots-hitting-gym">Futurism (d'après NYT)</a> | <a href="https://autonews.gasgoo.com/articles/news/yanfeng-international-partners-with-national-local-center-to-co-build-embodied-ai-proving-ground-2116419744797974528">Gasgoo</a> | <a href="https://www.jpost.com/science/ai-news/article-913207">The Jerusalem Post</a> | <a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/31/bytedance-accelerates-robotics-commercialisation-with-new-recruitment-drive">The Star</a> | <a href="https://www.jpost.com/health-and-wellness/article-913210">The Jerusalem Post</a>]]></description>
-      <pubDate>Sun, 01 Nov 2026 07:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261101.mp3" length="10803885" type="audio/mpeg"/>
-      <guid isPermaLink="false">ia-au-carre-2026-11-01</guid>
-      <link>https://antoine78300.github.io/ia-au-carre</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>116</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>

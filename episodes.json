@@ -1648,5 +1648,15 @@
     "size": 9549741,
     "guid": "ia-au-carre-2026-12-20",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 166,
+    "date": "2026-12-21T08:30:00",
+    "title": "IA au Carré #166 — 21/12/2026",
+    "description": "Au programme : financement record d'Anthropic, restrictions sur la recherche en IA, menaces cybersécurité et outils autonomes de pentest.\n\n📰 Sources : <a href=\"https://www.rescana.com/learn/artex-ai-supply-chain-attacks\">Rescana</a> | <a href=\"https://mlq.ai/news/anthropics-seven-co-founders-now-hold-about-37-billion-each-on-paper/\">MLQ.ai</a> | <a href=\"https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\">CNBC</a> | <a href=\"https://mlq.ai/news/ai-models-shipped-this-week-gemini-helium-gpt-live-12-and-mistral-5\">MLQ.ai</a> | <a href=\"https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks\">MarkTechPost</a> | <a href=\"https://www.instagram.com/p/DhK8ChGoEuU\">Perkitech (Instagram)</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261221.mp3",
+    "size": 9497901,
+    "guid": "ia-au-carre-2026-12-21",
+    "duration": "00:15:00"
   }
 ]
