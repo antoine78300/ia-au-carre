@@ -1428,5 +1428,15 @@
     "size": 4144125,
     "guid": "ai-square-2026-12-21",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 144,
+    "date": "2026-12-22T08:30:00",
+    "title": "AI Squared #144 — 22/12/2026",
+    "description": "On the program: AI agents' virtual wedding, offensive AI frameworks targeting global organizations, Anthropic's model advancement.\n\n📰 Sources : <a href=\"https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks\">HelpNetSecurity</a> | <a href=\"https://openai.com/index/voyager\">OpenAI</a> | <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks\">Microsoft Security Blog</a> | <a href=\"https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding\">SiliconAngle</a> | <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">Anthropic</a> | <a href=\"https://www.facebook.com/ABCNews/videos/openai-agents-trained-a-model-they-named-daughter-and-held-a-virtual-wedding/1211332265182334\">ABC News</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261222.mp3",
+    "size": 4208205,
+    "guid": "ai-square-2026-12-22",
+    "duration": "00:15:00"
   }
 ]
