@@ -1678,5 +1678,15 @@
     "size": 9873837,
     "guid": "ia-au-carre-2026-12-23",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 169,
+    "date": "2026-12-24T08:30:00",
+    "title": "IA au Carré #169 — 24/12/2026",
+    "description": "Au programme : agents autonomes, gestion de la mémoire des chatbots, consolidation industrielle en Chine.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=9dnWS9DfII8\">Power Platform Learners (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=ZPKp1vVmx7s\">Diego Davila TV (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=hFQbG7fLaFs\">Power Platform Learners (YouTube)</a> | <a href=\"https://www.iastem.org/events/2026-12-24/melbourne-australia\">IASTEM (International Association of Science, Technology, Engineering and Mathematics)</a> | <a href=\"https://finsight.work/jobExploration/detailV2/346475\">GenieLink (Plateforme recrutement Chine)</a> | <a href=\"https://whizi.io/it/resources/ai-chatbots-with-memory\">Whizi</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261224.mp3",
+    "size": 9433389,
+    "guid": "ia-au-carre-2026-12-24",
+    "duration": "00:15:00"
   }
 ]
