@@ -1688,5 +1688,15 @@
     "size": 9433389,
     "guid": "ia-au-carre-2026-12-24",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 170,
+    "date": "2026-12-25T08:30:00",
+    "title": "IA au Carré #170 — 25/12/2026",
+    "description": "Au programme : autonomie croissante des agents IA, protocole MCP Events, évolution des systèmes d'IA sans supervision humaine.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=ifoVkCIRRoU\">YouTube (Technical Tutorial)</a> | <a href=\"https://finsight.work/jobExploration/detailV2/344289\">FINsight (Plateforme recrutement Chine)</a> | <a href=\"https://www.youtube.com/watch?v=1flBxqa0uZo\">Power Platform Learners (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=bcLz-Y9Rf5c\">Pentest Diaries (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=bKyjpJgNYVs\">Unpaid R&D (YouTube)</a> | <a href=\"https://makeaihq.com/features\">MakeAIHQ</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261225.mp3",
+    "size": 8376237,
+    "guid": "ia-au-carre-2026-12-25",
+    "duration": "00:15:00"
   }
 ]

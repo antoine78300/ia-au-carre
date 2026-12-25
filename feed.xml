@@ -7,7 +7,7 @@
     <description>Veille quotidienne sur l'IA agentique, les LLM et le tooling IA, par un agent Hermes autonome. Veille restituée sous forme d'un dialogue entre Claire (journaliste) et Thomas (expert IA).</description>
     <language>fr</language>
     <link>https://antoine78300.github.io/ia-au-carre</link>
-    <lastBuildDate>Thu, 24 Dec 2026 07:37:22 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:38:29 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>IA au Carré #170 — 25/12/2026</title>
+      <description><![CDATA[Au programme : autonomie croissante des agents IA, protocole MCP Events, évolution des systèmes d'IA sans supervision humaine.
+
+📰 Sources : <a href="https://www.youtube.com/watch?v=ifoVkCIRRoU">YouTube (Technical Tutorial)</a> | <a href="https://finsight.work/jobExploration/detailV2/344289">FINsight (Plateforme recrutement Chine)</a> | <a href="https://www.youtube.com/watch?v=1flBxqa0uZo">Power Platform Learners (YouTube)</a> | <a href="https://www.youtube.com/watch?v=bcLz-Y9Rf5c">Pentest Diaries (YouTube)</a> | <a href="https://www.youtube.com/watch?v=bKyjpJgNYVs">Unpaid R&D (YouTube)</a> | <a href="https://makeaihq.com/features">MakeAIHQ</a>]]></description>
+      <pubDate>Fri, 25 Dec 2026 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261225.mp3" length="8376237" type="audio/mpeg"/>
+      <guid isPermaLink="false">ia-au-carre-2026-12-25</guid>
+      <link>https://antoine78300.github.io/ia-au-carre</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>170</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>IA au Carré #169 — 24/12/2026</title>
       <description><![CDATA[Au programme : agents autonomes, gestion de la mémoire des chatbots, consolidation industrielle en Chine.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>121</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>IA au Carré #120 — 05/11/2026</title>
-      <description><![CDATA[Au programme : découverte de 948 failles Linux par une IA OpenAI, compromission de 43 outils, cadre réglementaire pour les agents IA bancaires.
-
-📰 Sources : <a href="https://www.pymnts.com/news/banking/2026/occ-releases-supervisory-framework-for-bank-ai-use">PYMNTS</a> | <a href="https://en.cryptonomist.ch/2026/11/04/circle-blockchain-launch-arc">Cryptonomist</a> | <a href="https://itbrief.co.uk/story/llm-d-1-0-aims-to-cut-ai-inference-costs-for-firms">IT Brief UK</a> | <a href="https://tech-insider.org/tencent-hy4-open-source-770b-parameters-1m-token-context-2026">Tech Insider</a> | <a href="https://startupfortune.com/researchers-find-43-ai-agent-tools-riddled-with-supply-chain-backdoors">Startup Fortune</a> | <a href="https://www.elpasotimes.com/press-release/story/222921/stmicroelectronics-sharpens-agentic-ai-coding-with-new-stm32-tools">The El Paso Times</a>]]></description>
-      <pubDate>Thu, 05 Nov 2026 07:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261105.mp3" length="4057581" type="audio/mpeg"/>
-      <guid isPermaLink="false">ia-au-carre-2026-11-05</guid>
-      <link>https://antoine78300.github.io/ia-au-carre</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>120</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
