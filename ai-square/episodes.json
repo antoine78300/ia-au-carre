@@ -1458,5 +1458,15 @@
     "size": 4493613,
     "guid": "ai-square-2026-12-24",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 147,
+    "date": "2026-12-25T08:30:00",
+    "title": "AI Squared #147 — 25/12/2026",
+    "description": "On the program: AI agents gaining autonomy, MCP Events, latest developments in autonomous AI systems.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=ifoVkCIRRoU\">YouTube (Technical Tutorial)</a> | <a href=\"https://finsight.work/jobExploration/detailV2/344289\">FINsight (Plateforme recrutement Chine)</a> | <a href=\"https://www.youtube.com/watch?v=1flBxqa0uZo\">Power Platform Learners (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=bcLz-Y9Rf5c\">Pentest Diaries (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=bKyjpJgNYVs\">Unpaid R&D (YouTube)</a> | <a href=\"https://makeaihq.com/features\">MakeAIHQ</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261225.mp3",
+    "size": 3992925,
+    "guid": "ai-square-2026-12-25",
+    "duration": "00:15:00"
   }
 ]
