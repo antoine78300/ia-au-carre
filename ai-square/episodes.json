@@ -1468,5 +1468,15 @@
     "size": 3992925,
     "guid": "ai-square-2026-12-25",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 148,
+    "date": "2026-12-26T08:30:00",
+    "title": "AI Squared #148 — 26/12/2026",
+    "description": "On program: AI music generation with Suno, artificial intelligence in daily life, holiday tech trends.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=2hZN8p54B44\">Eonloom Studio (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=K03rEt7lSO8\">Nippon Television News Japan</a> | <a href=\"https://www.conferenceineurope.org/event-icraai-skopje-macedonia-dec-2026-1960200\">ConferenceInEurope / ConferenceAlert</a> | <a href=\"https://www.epfl.ch/labs/limno/news\">EPFL</a> | <a href=\"https://www.conferencealert.com/eventdetail/2155822\">ConferenceAlert</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261226.mp3",
+    "size": 3842013,
+    "guid": "ai-square-2026-12-26",
+    "duration": "00:15:00"
   }
 ]
