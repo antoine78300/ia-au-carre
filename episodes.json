@@ -1698,5 +1698,15 @@
     "size": 8376237,
     "guid": "ia-au-carre-2026-12-25",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 171,
+    "date": "2026-12-26T08:30:00",
+    "title": "IA au Carré #171 — 26/12/2026",
+    "description": "Au programme : génération musicale par IA avec Suno, actualités fascinantes de la semaine, impact de l'IA au quotidien.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=2hZN8p54B44\">Eonloom Studio (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=K03rEt7lSO8\">Nippon Television News Japan</a> | <a href=\"https://www.conferenceineurope.org/event-icraai-skopje-macedonia-dec-2026-1960200\">ConferenceInEurope / ConferenceAlert</a> | <a href=\"https://www.epfl.ch/labs/limno/news\">EPFL</a> | <a href=\"https://www.conferencealert.com/eventdetail/2155822\">ConferenceAlert</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261226.mp3",
+    "size": 8235309,
+    "guid": "ia-au-carre-2026-12-26",
+    "duration": "00:15:00"
   }
 ]
