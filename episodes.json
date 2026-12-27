@@ -1708,5 +1708,15 @@
     "size": 8235309,
     "guid": "ia-au-carre-2026-12-26",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 172,
+    "date": "2026-12-27T08:30:00",
+    "title": "IA au Carré #172 — 27/12/2026",
+    "description": "Au programme : contrats IA militaires, robots d'inspection navale, innovations technologiques dans la défense.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=9Jk4sp7xAxI\">YAMI SOUND - AI (YouTube)</a> | <a href=\"https://conferenceinc.net/event/12th-international-conference-artificial-intelligence-applications-ai-dubai-2026\">ConferenceInc</a> | <a href=\"https://www.youtube.com/watch?v=wrwDy_yCtBo\">WLTH (YouTube)</a> | <a href=\"https://haiwaidian.com/activities/995340707\">Haiwaidian (Plateforme événements Chine)</a> | <a href=\"https://www.conferenceineurope.org/event-gsasdig-jakarta-indonesia-dec-2026-2810212\">ConferenceInEurope</a> | <a href=\"https://www.conferenceineurope.org/event-wrc-bangkok-thailand-dec-2026-2507673\">Conference in Europe</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261227.mp3",
+    "size": 10458669,
+    "guid": "ia-au-carre-2026-12-27",
+    "duration": "00:15:00"
   }
 ]
