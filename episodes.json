@@ -1728,5 +1728,15 @@
     "size": 8905773,
     "guid": "ia-au-carre-2026-12-28",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 174,
+    "date": "2026-12-29T08:30:00",
+    "title": "IA au Carré #174 — 29/12/2026",
+    "description": "Au programme : gouvernance IA en santé, défaillances d'agents en production, roadmap IA 2027.\n\n📰 Sources : <a href=\"https://walled.ai/blog/ai-governance-framework-for-healthcare\">WalledAI</a> | <a href=\"https://link.springer.com/content/pdf/10.1007/978-3-031-97144-0_19.pdf\">Springer Nature Link</a> | <a href=\"https://www.youtube.com/watch?v=NDDPyQAakvU\">Quantum & Cognition (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=GvAEQq7ayQI\">DeepLearning.AI (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=10hmPn-UdUg\">Liquid Galaxy (YouTube)</a> | <a href=\"https://www.youtube.com/watch?v=4tR1FgToJwE\">Power Platform Learners (YouTube)</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261229.mp3",
+    "size": 11590701,
+    "guid": "ia-au-carre-2026-12-29",
+    "duration": "00:15:00"
   }
 ]
