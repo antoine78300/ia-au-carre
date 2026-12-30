@@ -1508,5 +1508,15 @@
     "size": 5093085,
     "guid": "ai-square-2026-12-29",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 152,
+    "date": "2026-12-30T08:30:00",
+    "title": "AI Squared #152 — 30/12/2026",
+    "description": "At programme: GPT-5 leak, autonomous agent teams, memory as competitive advantage in AI startups.\n\n📰 Sources : <a href=\"https://zylver.com/blog/what-to-prioritize-ai-roadmap-2027\">Zylver</a> | <a href=\"https://www.youtube.com/watch?v=jLK_ge7y-IY\">YouTube</a> | <a href=\"https://www.youtube.com/watch?v=je3nE9I23gE\">Intelligence Frontier</a> | <a href=\"https://www.youtube.com/watch?v=NmElVGtNCg0\">Power Platform Learners (YouTube)</a> | <a href=\"https://aiskill.market/blog/memory-as-a-product-moat\">AI Skill Market Blog</a> | <a href=\"https://jhatpatresume.com/en/jobs/lead-software-engineer-generative-ai-data-platform-88eoi0\">Jhatpat Resume Jobs</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261230.mp3",
+    "size": 4575117,
+    "guid": "ai-square-2026-12-30",
+    "duration": "00:15:00"
   }
 ]
