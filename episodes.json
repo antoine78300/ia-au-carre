@@ -1738,5 +1738,15 @@
     "size": 11590701,
     "guid": "ia-au-carre-2026-12-29",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 175,
+    "date": "2026-12-30T08:30:00",
+    "title": "IA au Carré #175 — 30/12/2026",
+    "description": "Au programme : fuite de GPT-5, agents IA autonomes, mémoire comme nouvelle arme des startups.\n\n📰 Sources : <a href=\"https://zylver.com/blog/what-to-prioritize-ai-roadmap-2027\">Zylver</a> | <a href=\"https://www.youtube.com/watch?v=jLK_ge7y-IY\">YouTube</a> | <a href=\"https://www.youtube.com/watch?v=je3nE9I23gE\">Intelligence Frontier</a> | <a href=\"https://www.youtube.com/watch?v=NmElVGtNCg0\">Power Platform Learners (YouTube)</a> | <a href=\"https://aiskill.market/blog/memory-as-a-product-moat\">AI Skill Market Blog</a> | <a href=\"https://jhatpatresume.com/en/jobs/lead-software-engineer-generative-ai-data-platform-88eoi0\">Jhatpat Resume Jobs</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20261230.mp3",
+    "size": 9942573,
+    "guid": "ia-au-carre-2026-12-30",
+    "duration": "00:15:00"
   }
 ]
