@@ -1518,5 +1518,15 @@
     "size": 4575117,
     "guid": "ai-square-2026-12-30",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 153,
+    "date": "2026-12-31T08:30:00",
+    "title": "AI Squared #153 — 31/12/2026",
+    "description": "On program: GPT-5 leak details, record-breaking open-source tool, and tireless AI agents.\n\n📰 Sources : <a href=\"https://dev.to/bytesentrix/three-markets-three-different-ai-rules-what-to-build-before-you-ship-in-australia-singapore-and-3ji1\">DEV Community</a> | <a href=\"https://www.linkedin.com/pulse/daily-signal-google-blocks-gemini-from-weakening-saaket-varma-phd-6ydhe\">KiaDev AI News / LinkedIn</a> | <a href=\"https://aiagentstore.ai/ai-agent-news/today\">AI Agent News Today</a> | <a href=\"https://thevergetoday.pages.dev/news/752091/openai-gpt-5-model-announcement-github-leak\">The Verge Today / Online Tech Tips</a> | <a href=\"https://dev.to/velkumar_santhanaraj_9f8e/tool-calling-mcp-or-skills-choosing-the-right-integration-for-a-net-ai-feature-5548\">DEV Community</a> | <a href=\"https://www.livemint.com/ai/coforge-combines-nexa-and-nuuron-to-speed-up-ai-powered-insurance-product-launches-here-s-how-11798639974069.html\">Mint</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261231.mp3",
+    "size": 4072269,
+    "guid": "ai-square-2026-12-31",
+    "duration": "00:15:00"
   }
 ]
