@@ -1528,5 +1528,15 @@
     "size": 4072269,
     "guid": "ai-square-2026-12-31",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 154,
+    "date": "2027-01-01T08:30:00",
+    "title": "AI Squared #154 — 01/01/2027",
+    "description": "On the program: AI pricing breakdown, autonomous agents, medicine and air traffic innovations.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=qUcinLIPYOk\">Open-Source LLM Course (YouTube)</a> | <a href=\"https://bolna.work/docs/changelog/december-2026\">Bolna Documentation</a> | <a href=\"https://aibizmaster.com/pricing-benchmarks\">AI Biz Master</a> | <a href=\"https://doi.org/10.1007/978-981-92-2852-2_30\">Springer Nature Link</a> | <a href=\"https://pubmed.ncbi.nlm.nih.gov/42978152\">PubMed NCBI</a> | <a href=\"https://aiskill.market/blog/observability-for-agents-looks-nothing-like-services\">AI Skill Market Blog</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20270101.mp3",
+    "size": 4753965,
+    "guid": "ai-square-2027-01-01",
+    "duration": "00:15:00"
   }
 ]
