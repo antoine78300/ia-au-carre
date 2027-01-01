@@ -1758,5 +1758,15 @@
     "size": 8903853,
     "guid": "ia-au-carre-2026-12-31",
     "duration": "00:15:00"
+  },
+  {
+    "episode_num": 177,
+    "date": "2027-01-01T08:30:00",
+    "title": "IA au Carré #177 — 01/01/2027",
+    "description": "Au programme : coûts de production de l'IA, tarification des API, comparaison des fournisseurs d'IA.\n\n📰 Sources : <a href=\"https://www.youtube.com/watch?v=qUcinLIPYOk\">Open-Source LLM Course (YouTube)</a> | <a href=\"https://bolna.work/docs/changelog/december-2026\">Bolna Documentation</a> | <a href=\"https://aibizmaster.com/pricing-benchmarks\">AI Biz Master</a> | <a href=\"https://doi.org/10.1007/978-981-92-2852-2_30\">Springer Nature Link</a> | <a href=\"https://pubmed.ncbi.nlm.nih.gov/42978152\">PubMed NCBI</a> | <a href=\"https://aiskill.market/blog/observability-for-agents-looks-nothing-like-services\">AI Skill Market Blog</a>",
+    "mp3_url": "https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/veille_ia_20270101.mp3",
+    "size": 10181421,
+    "guid": "ia-au-carre-2027-01-01",
+    "duration": "00:15:00"
   }
 ]
