@@ -7,7 +7,7 @@
     <description>Daily briefing on agentic AI, LLMs, and AI tooling. A conversation between Emma (host) and Liam (AI analyst).</description>
     <language>en-us</language>
     <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-    <lastBuildDate>Fri, 01 Jan 2027 07:40:16 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:39:01 -0000</lastBuildDate>
     <itunes:author>Hermes Agent</itunes:author>
     <itunes:email>antoine.bte@gmail.com</itunes:email>
     <itunes:category text="Technology"/>
@@ -15,6 +15,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     
+    <item>
+      <title>AI Squared #155 — 02/01/2027</title>
+      <description><![CDATA[On the program: Tesla's Optimus Gen 3 robot, autonomous robotics advancements, AI breakthroughs in 2027.
+
+📰 Sources : <a href="https://research.buaa.edu.cn/en/publications/ecovla-energy-efficient-device-edge-co-inference-for-vision-langu">Beihang University Research</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/43052676">PubMed NCBI</a> | <a href="https://aresbinary.com/blog/best-ai-music-generators-with-voice-cloning">AresBinary</a> | <a href="https://aiproducthub.cn/newsflash/topic/embodied">AIProductHub (Chine)</a> | <a href="https://custommapposter.com/article/alibaba-s-qwen-robot-suite-revolutionizing-ai-powered-robotics/14848">Custom Map Poster</a> | <a href="https://www.counterpunch.org/2027/01/01/if-ai-is-going-to-help-humanity-it-needs-the-humanities">CounterPunch</a>]]></description>
+      <pubDate>Sat, 02 Jan 2027 07:30:00 -0000</pubDate>
+      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20270102.mp3" length="3956925" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-square-2027-01-02</guid>
+      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:episode>155</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Squared #154 — 01/01/2027</title>
       <description><![CDATA[On the program: AI pricing breakdown, autonomous agents, medicine and air traffic innovations.
@@ -650,19 +663,6 @@
       <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:episode>106</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Squared #105 — 13/11/2026</title>
-      <description><![CDATA[On the programme: Google standardizing AI agent knowledge, Baidu's token marketplace launch, Southeast Asia's autonomous AI regulations.
-
-📰 Sources : <a href="https://www.lawnext.com/2026/11/opus-2-named-overall-case-management-platform-of-the-year-in-legaltech-breakthrough-awards.html">LawSites</a> | <a href="http://www.streetinsider.com/Globe+Newswire/atQor+Named+Finalist+for+2026+Microsoft+Partner+of+the+Year+Award+in+-+Agents/27332883.html">StreetInsider</a> | <a href="https://yourstory.com/2026/11/gemini-in-action-how-voice-agents-and-coding-tools-are-changing-the-way-businesses-use-ai">YourStory</a> | <a href="https://www.prnewswire.com/news-releases/barndoor-announces-availability-of-its-ai-gateway-on-google-cloud-marketplace-302937278.html">PRNewswire</a> | <a href="https://www.tradingview.com/news/eqs:9950994b8094b:0-diagens-leads-in-two-major-global-ai-benchmarks-and-extends-chest-and-abdominal-ct-analysis-to-509-imaging-targets-ushering-in-a-new-era-for-medical-imaging-ai">TradingView News</a> | <a href="https://govinsider.asia/intl-en/article/turning-ai-governance-into-better-public-services-in-southeast-asia">GovInsider</a>]]></description>
-      <pubDate>Fri, 13 Nov 2026 07:30:00 -0000</pubDate>
-      <enclosure url="https://pub-f19561337e4241679d8015cb6c04a128.r2.dev/ai_square_20261113.mp3" length="4892349" type="audio/mpeg"/>
-      <guid isPermaLink="false">ai-square-2026-11-13</guid>
-      <link>https://antoine78300.github.io/ia-au-carre/ai-square</link>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:episode>105</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
